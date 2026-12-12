@@ -1,0 +1,16 @@
+{
+  "name": "northwind-pmo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A project management office dashboard: portfolio RAG, budget against actual, milestones, RAID log, deliverables and a weekly status report.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
