@@ -8,6 +8,20 @@ tracking, a RAID log, deliverables and sign-offs, and a weekly status report.
 
 Everything is seeded demonstration data. Open **Reset demo data** at any time to put it back.
 
+## Screenshots
+
+Captured from the live site.
+
+![Portfolio overview](docs/screenshots/portfolio-overview.png)
+
+![Project detail](docs/screenshots/project-detail.png)
+
+![RAID log](docs/screenshots/raid-log.png)
+
+![Deliverables and sign-offs](docs/screenshots/deliverables.png)
+
+![Weekly status report](docs/screenshots/status-report.png)
+
 ## What it does
 
 - **Portfolio overview** — approved budget against actual, variance to plan, RAG split, cumulative
